@@ -1,0 +1,39 @@
+# ---------- Backend (Django) ----------
+# Entorno virtual
+icard_django/envs/
+venv/
+.venv/
+
+# Base de datos local (contiene usuarios y pedidos de prueba)
+*.sqlite3
+
+# Imágenes subidas por los usuarios
+icard_django/icard/uploads/
+
+# Variables de entorno (SECRET_KEY, etc.)
+.env
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+
+# ---------- Frontend (React) ----------
+icard_react/node_modules/
+icard_react/build/
+icard_react/coverage/
+icard_react/.env.local
+icard_react/.env.*.local
+# package-lock.json quedó desactualizado; el proyecto usa yarn.lock
+icard_react/package-lock.json
+# README genérico de Create React App (el README principal está en la raíz)
+icard_react/README.md
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---------- Sistema y editores ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
