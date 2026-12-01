@@ -2,7 +2,7 @@
 
 Aplicación web para restaurantes: el cliente **escanea el código QR de su mesa**, ve la carta, hace su pedido y pide la cuenta desde el celular. El personal gestiona mesas, pedidos y cobros desde un panel de administración.
 
-Proyecto académico (2024), desarrollado a partir del curso **iCard de TinCode** y mejorado después con correcciones de seguridad y pruebas automatizadas.
+Proyecto académico (2024), mejorado después con correcciones de seguridad y pruebas automatizadas.
 
 ## Funcionalidades
 
